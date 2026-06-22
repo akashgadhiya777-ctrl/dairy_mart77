@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Oder_tracking">
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Oder Tracking"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:padding="10dp"/>
+
+    <LinearLayout
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:orientation="vertical"
+      android:layout_gravity="center"
+      android:gravity="center"
+      android:layout_marginTop="150dp">
+
+      <TextView
+          android:id="@+id/txtPlaced"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="Oder Placed✅"
+          android:textSize="18sp"
+          android:padding="10dp"/>
+      <TextView
+          android:id="@+id/txtPacked"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="📦Packed"
+          android:textSize="18sp"
+          android:padding="10dp"/>
+      <TextView
+          android:id="@+id/txtShipped"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="🚚 Shipped"
+          android:textSize="18sp"
+          android:padding="10dp"/>
+      <TextView
+          android:id="@+id/txtDelivery"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="🏠Out For Delivery"
+          android:textSize="18sp"
+          android:padding="10dp"/>
+      <TextView
+          android:id="@+id/txtDone"
+          android:layout_width="wrap_content"
+          android:layout_height="wrap_content"
+          android:text="🎉Delivered"
+          android:textSize="18sp"
+          android:padding="10dp"/>
+  </LinearLayout>
+</LinearLayout>

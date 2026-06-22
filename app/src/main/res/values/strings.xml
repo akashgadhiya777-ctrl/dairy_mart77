@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">dairy_mart77</string>
+    <string name="open">OpenDrawer</string>
+    <string name="Close">ClosedDrawer</string>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "748284027163",
+    "project_id": "dairy-mart77",
+    "storage_bucket": "dairy-mart77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748284027163:android:434dda6348ff71556f73be",
+        "android_client_info": {
+          "package_name": "com.example.dairy_mart77"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAKgrRqyu3l16-lA6G9T6hwcrkjjCbNSsk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

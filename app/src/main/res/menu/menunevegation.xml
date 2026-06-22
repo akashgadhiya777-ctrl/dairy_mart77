@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+      <item
+          android:id="@+id/Home2"
+          android:title="Home"/>
+      <item
+          android:id="@+id/Profile2"
+          android:title="UserDetiles"
+          android:icon="@drawable/outline_co_present_24"/>
+      <item
+          android:id="@+id/Recentsearches"
+          android:title="Recent searches"
+          android:icon="@drawable/baseline_search_24"/>
+      <item
+          android:id="@+id/wishlist"
+          android:title="Wishlist"
+          android:icon="@drawable/baseline_favorite_24"/>
+      <item
+          android:id="@+id/oderHistory"
+          android:title="Oder History"
+          android:icon="@drawable/baseline_history_24"
+          />
+      <item
+          android:id="@+id/nav_setting"
+          android:title="Settings"
+          android:icon="@drawable/baseline_settings_24"/>
+
+</menu>
